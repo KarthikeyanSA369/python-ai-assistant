@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CineMatch AI | Discover Your Next Movie</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="/" class="logo">
+            <span class="logo-icon">C</span>
+            CineMatch<span class="logo-ai">AI</span>
+        </a>
+
+        <div class="nav-status">
+            <span class="status-dot"></span>
+            AI RECOMMENDATION ENGINE
+        </div>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+
+            <div class="hero-tag">
+                YOUR PERSONAL MOVIE DISCOVERY ENGINE
+            </div>
+
+            <h1>
+                Find your next<br>
+                <span>favorite movie.</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover movies you'll love with intelligent recommendations
+                powered by machine learning.
+            </p>
+
+
+            <!-- SEARCH FORM -->
+            <form id="searchForm" class="search-box">
+
+                <span class="search-icon">⌕</span>
+
+                <input
+                    type="text"
+                    id="movieInput"
+                    placeholder="Search a movie, e.g. Toy Story (1995)"
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit" id="searchButton">
+                    Discover <span>→</span>
+                </button>
+
+            </form>
+
+            <p class="search-hint">
+                Try searching for Toy Story, Avatar, or Shrek
+            </p>
+
+        </section>
+
+
+        <!-- LOADING -->
+        <section id="loader" class="loader hidden">
+
+            <div class="spinner"></div>
+
+            <p>Finding movies you'll love...</p>
+
+        </section>
+
+
+        <!-- ERROR MESSAGE -->
+        <div id="errorMessage" class="error-message hidden"></div>
+
+
+        <!-- RECOMMENDATIONS -->
+        <section id="resultsSection" class="results-section hidden">
+
+            <div class="section-heading">
+
+                <div>
+                    <div class="eyebrow">PERSONALIZED DISCOVERY</div>
+
+                    <h2>Recommended for you</h2>
+
+                    <p id="resultDescription"></p>
+                </div>
+
+                <div class="result-count" id="resultCount">
+                    0 MOVIES
+                </div>
+
+            </div>
+
+            <div id="movieGrid" class="movie-grid"></div>
+
+        </section>
+
+
+        <!-- EMPTY STATE -->
+        <section id="emptyState" class="empty-state">
+
+            <div class="empty-icon">✦</div>
+
+            <h3>Your next movie is waiting.</h3>
+
+            <p>
+                Search for a movie to discover similar titles.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-logo">
+            CineMatch AI
+        </div>
+
+        <p>
+            Powered by Machine Learning · Built with Python
+        </p>
+
+        <span>
+            Discover. Explore. Enjoy.
+        </span>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
